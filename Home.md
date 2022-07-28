@@ -21,6 +21,6 @@ Here details about android application 'CardiacRecorder' can be found.
 </tr>
 </table>
 
-#Important Links
+# Important Links
 * <a href="https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png">UML Diagram</a>
 
