@@ -25,3 +25,10 @@ Here details about android application 'CardiacRecorder' can be found.
 * <a href="https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png">UML Diagram</a>
 * <a href="https://github.com/users/abrarhasan3/projects/2">Task distributions</a>
 
+# Final Project Video
+* <a href = " ">Final 'CardiacRecorder' app demo</a>
+
+# Testing Video (UI,Intent,Continuous Integration Testing)
+* <a href = " ">UI Testing Video</a>
+* <a href = " ">Unit and Continuous Integration Testing Video</a>
+
