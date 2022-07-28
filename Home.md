@@ -29,7 +29,7 @@ Here details about android application 'CardiacRecorder' can be found.
 
 
 # Final Project Video
-* <a href = "https://youtu.be/zfzxh92onXQ">Final 'CardiacRecorder' app demo</a>
+* <a href = "https://youtu.be/fOVthpWgMOY">Final 'CardiacRecorder' app demo</a>
 
 # Testing Video (UI,Intent,Continuous Integration Testing)
 * <a href = " ">UI Testing Video</a>
