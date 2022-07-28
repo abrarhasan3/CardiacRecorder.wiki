@@ -27,7 +27,7 @@ Here details about android application 'CardiacRecorder' can be found.
 * <a href="https://abrarhasan3.github.io/CardiaRecorder/">JavaDoc</a>
 
 # Final Project Video
-* <a href = " ">Final 'CardiacRecorder' app demo</a>
+* <a href = "https://youtu.be/zfzxh92onXQ">Final 'CardiacRecorder' app demo</a>
 
 # Testing Video (UI,Intent,Continuous Integration Testing)
 * <a href = " ">UI Testing Video</a>
