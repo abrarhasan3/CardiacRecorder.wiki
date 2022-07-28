@@ -31,5 +31,5 @@ Here details about android application 'CardiacRecorder' can be found.
 
 # Testing Video (UI,Intent,Continuous Integration Testing)
 * <a href = " ">UI Testing Video</a>
-* <a href = " ">Unit and Continuous Integration Testing Video</a>
+* <a href = "https://youtu.be/ufX6g1FCQmg">Unit and Continuous Integration Testing Video</a>
 
