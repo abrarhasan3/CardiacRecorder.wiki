@@ -24,6 +24,7 @@ Here details about android application 'CardiacRecorder' can be found.
 # Important Links
 * <a href="https://user-images.githubusercontent.com/51283472/181580080-c4115dc3-e47e-4b18-b289-3b8a8c60f07e.png">UML Diagram</a>
 * <a href="https://github.com/users/abrarhasan3/projects/2">Task distributions</a>
+* <a href="https://abrarhasan3.github.io/CardiaRecorder/">JavaDoc</a>
 
 # Final Project Video
 * <a href = " ">Final 'CardiacRecorder' app demo</a>
